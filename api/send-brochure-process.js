@@ -99,7 +99,7 @@ export default async function handler(req, res) {
       },
       body: JSON.stringify({
         from: 'Bread&AI <contact@breadai.co.kr>',
-        to: 'contact@breadai.co.kr',
+        to: ['contact@breadai.co.kr', 'wk.bae@breadai.co.kr'],
         subject: `${visitorFailed ? '[확인 필요: 고객 메일 발송 실패] ' : ''}[소개서 요청] ${company} ${name}`,
         html: `
           <div style="font-family:sans-serif;padding:20px">

@@ -94,7 +94,7 @@ export default async function handler(req, res) {
       },
       body: JSON.stringify({
         from: 'Bread&AI <contact@breadai.co.kr>',
-        to: 'contact@breadai.co.kr',
+        to: ['contact@breadai.co.kr', 'wk.bae@breadai.co.kr'],
         reply_to: email,
         subject: plan
           ? `[도입 문의 · ${plan}] ${company} ${name}`

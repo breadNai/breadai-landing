@@ -122,7 +122,7 @@ async function notifyFailure(apiKey, lead, reason) {
       headers: { 'Authorization': `Bearer ${apiKey}`, 'Content-Type': 'application/json' },
       body: JSON.stringify({
         from: 'Bread&AI <contact@breadai.co.kr>',
-        to: 'contact@breadai.co.kr',
+        to: ['contact@breadai.co.kr', 'wk.bae@breadai.co.kr'],
         subject: `[확인 필요] 소개서 자동 발송 실패: ${lead.company} ${lead.name}`,
         html: `<div style="font-family:sans-serif;padding:20px;font-size:14px;color:#333;line-height:1.7">
           <p style="color:#B4472C;font-weight:700">소개서 자동 발송이 실패했습니다. 아래 분께 소개서를 직접 보내주세요.</p>
